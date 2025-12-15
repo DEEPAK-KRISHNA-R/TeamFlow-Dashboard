@@ -1,0 +1,49 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background-color:#121212; color:#fff; }
+button { cursor:pointer; }
+
+/* Login */
+.login-container { display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; }
+.login-container input, .login-container textarea, .login-container select { padding:10px; margin:5px 0; width:250px; border-radius:5px; border:none; }
+.login-container button { padding:10px 20px; margin-top:10px; background-color:#e50914; color:#fff; border:none; border-radius:5px; font-weight:bold; }
+.login-container span { color:#e50914; cursor:pointer; }
+
+/* Dashboard Layout */
+.dashboard { display:flex; height:100vh; }
+
+/* Sidebar */
+.sidebar { width:250px; background-color:#1f1f1f; padding:20px; overflow-y:auto; }
+.sidebar h2 { color:#e50914; margin-bottom:20px; }
+.sidebar button { width:100%; padding:10px; margin-top:10px; background-color:#e50914; border:none; border-radius:5px; color:#fff; }
+
+/* Main Content */
+.main { flex:1; padding:20px; overflow-y:auto; }
+.navbar { display:flex; justify-content:flex-end; margin-bottom:20px; }
+.navbar input { padding:8px; border-radius:5px; border:none; width:200px; margin-right:10px; }
+.navbar button { margin-left:5px; padding:8px 12px; border:none; border-radius:5px; background-color:#e50914; color:#fff; }
+
+/* Sections */
+.section { margin-bottom:30px; }
+.card-container { display:flex; overflow-x:auto; margin-top:10px; }
+.card-container .card { background-color:#282828; width:200px; height:120px; margin-right:10px; padding:10px; border-radius:10px; flex-shrink:0; }
+
+/* Kanban */
+.kanban-board { display:flex; justify-content:space-between; margin-top:10px; }
+.column { background-color:#282828; width:32%; padding:10px; border-radius:10px; min-height:150px; }
+.task { background-color:#e50914; margin:5px 0; padding:10px; border-radius:5px; cursor:grab; color:#fff; }
+
+/* Chat */
+.chat-box { background-color:#282828; height:150px; padding:10px; border-radius:10px; overflow-y:auto; margin-bottom:5px; }
+.chat-box .message { margin:5px 0; }
+
+/* Add Buttons */
+.add-btn { margin-top:10px; padding:5px 10px; border:none; border-radius:5px; background-color:#e50914; color:#fff; cursor:pointer; }
+
+/* Modal */
+.modal { display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.7); justify-content:center; align-items:center; }
+.modal-content { background-color:#1f1f1f; padding:20px; border-radius:10px; width:300px; text-align:center; position:relative; }
+.modal-content .close { position:absolute; right:10px; top:10px; cursor:pointer; font-size:20px; color:#fff; }
+
+/* Scrollbar */
+.card-container::-webkit-scrollbar, .chat-box::-webkit-scrollbar, .sidebar::-webkit-scrollbar { height:6px; width:6px; }
+.card-container::-webkit-scrollbar-thumb, .chat-box::-webkit-scrollbar-thumb, .sidebar::-webkit-scrollbar-thumb { background-color:#e50914; border-radius:3px; }
